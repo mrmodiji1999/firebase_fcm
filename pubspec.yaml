@@ -1,6 +1,6 @@
 name: firebase_fcm
 description: A Flutter package to construct and dispatch Firebase Cloud Messaging (FCM) v1 notifications from Dart using Service Account OAuth2 credentials.
-version: 0.0.1
+version: 0.0.2
 repository: https://github.com/mrmodiji1999/firebase_fcm
 screenshots:
   - description: 'Interactive FCM Send Console Credentials'
