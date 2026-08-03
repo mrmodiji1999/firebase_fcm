@@ -1,5 +1,7 @@
 # firebase_fcm
 
+https://pub.dev/packages/firebase_fcm
+
 A lightweight, modern, and reliable Flutter package to easily dispatch Firebase Cloud Messaging (FCM) v1 notifications directly from Dart code using Google Cloud Service Account credentials.
 
 No need to spin up a custom backend or Cloud Function just to test or trigger push notifications.
